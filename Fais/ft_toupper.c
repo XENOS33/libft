@@ -12,18 +12,24 @@
 
 #include "libft.h"
 
-int	ft_toupper (int c)
+int	ft_toupper(int c)
 {
-	if (c >= 'A' && c <= 'Z')
-		c += 32;
+	if (c >= 'a' && c <= 'z')
+		c -= 32;
 	return (c);
 }
 
 /*
-
 int main()
 {
-	int c = 65;
-	printf("%d\n", ft_toupper (c));
+	int i;
+
+	i = 97;
+	while (i <= 122)
+	{
+		int c = i;
+		printf("%d\n", ft_toupper (c));
+		i++;
+	}
 }
 */

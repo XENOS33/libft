@@ -36,8 +36,8 @@ size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 int main()
 {
 
-    char dst[] = "NULL";
-    char src[] = "coucou ca va ?";
+    char dst[] = "";
+    char src[] = "";
     size_t needed = ft_strlcpy( dst, src, sizeof dst );
 
     printf( "%s\n", dst );

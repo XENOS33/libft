@@ -21,9 +21,7 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 
 	i = 0;
 	j = 0;
-	while (src[i])
-		i++;
-	len_src = i;
+	len_src = ft_strlen(src);
 	if (size == 0)
 		return (len_src);
 	while (j < size && dst[j])
@@ -31,7 +29,6 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	len_dst = j;
 	if (len_dst == size)
 		return (size + len_src);
-	i = 0;
 	while (src[i] && i < size - len_dst - 1)
 	{
 		dst[j] = src[i];
