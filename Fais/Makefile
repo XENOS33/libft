@@ -18,7 +18,8 @@ SOURCES = \
 	ft_strlcpy.c \
 	ft_strlen.c \
 	ft_strncmp.c \
-	ft_strlcat.c
+	ft_strlcat.c \
+	ft_toupper.c
 
 OBJECTS = $(SOURCES:.c=.o)
 

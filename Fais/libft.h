@@ -6,7 +6,7 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/21 21:42:43 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/22 00:26:21 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/22 11:00:40 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,7 @@
 # include <unistd.h>
 # include <ctype.h>
 # include <stdlib.h>
+# include <ctype.h>
 
 int	ft_strncmp(const char *s1, const char *s2, size_t n);
 int	ft_atoi(const char *nptr);
