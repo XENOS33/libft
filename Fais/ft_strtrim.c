@@ -1,32 +1,42 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_isascii.c                                       :+:      :+:    :+:   */
+/*   ft_strtrim.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/20 11:54:41 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/21 22:05:55 by clbranas         ###   ########.fr       */
+/*   Created: 2026/10/23 00:33:06 by clbranas          #+#    #+#             */
+/*   Updated: 2026/10/23 01:54:04 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	ft_isascii(int c)
+char	*ft_strtrim(char const *s1, char const *set)
 {
-	if (!(c >= 0 && c <= 127))
-		return (0);
-	else
-		return (1);
+	char	*result;
+	int		i;
+	int		j;
+	int		k;
+
+	i = 0;
+	k = 0;
+	if (!s1 || !set)
+		return (NULL);
+	while (s1[i] && ft_strrchr(set, s1[i]))
+		i++;
+	j = ft_strlen(s1);
+	while (j > i && ft_strrchr(set, s1[j - 1]))
+		j--;
+	result = malloc((i - j) + 1);
+	if (!result)
+		return (NULL);
+	while (i < j)
+	{
+		result[k] = s1[i];
+		i++;
+		k++;
+	}
+	result[k] = '\0';
+	return (result);
 }
-
-/*
-
-int main()
-{
-    int c;
-
-    c = 127;
-    printf("%d\n", ft_isascii(c));
-}
-*/

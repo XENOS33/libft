@@ -27,7 +27,10 @@ SOURCES = \
 	ft_memcmp.c \
 	ft_strnstr.c \
 	ft_calloc.c \
-	ft_strdup.c
+	ft_strdup.c \
+	ft_substr.c \
+	ft_strjoin.c \
+	ft_strtrim.c
 
 OBJECTS = $(SOURCES:.c=.o)
 
