@@ -6,7 +6,7 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 11:55:30 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/21 23:13:08 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/22 20:13:17 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,7 @@ int	ft_strncmp(const char *s1, const char *s2, size_t n)
 	while (i < n)
 	{
 		if ((unsigned char)s1[i] != (unsigned char)s2[i])
-    		return ((unsigned char)s1[i] - (unsigned char)s2[i]);
+			return ((unsigned char)s1[i] - (unsigned char)s2[i]);
 		if ((unsigned char)s1[i] == '\0')
 			return (0);
 		i++;
