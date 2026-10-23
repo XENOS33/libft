@@ -6,7 +6,7 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/23 13:11:57 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/23 17:13:40 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/23 17:36:37 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,7 @@ static int	ft_nbrlen(long nb)
 	if (nb < 0)
 	{
 		len++;
-		nb = -nb;
+		nb *= -1;
 	}
 	while (nb > 9)
 	{
@@ -57,10 +57,8 @@ char	*ft_itoa(int n)
 	return (res);
 }
 
-/*
-int	main(int ac, char **av)
-{
-	//printf("%s\n", ft_itoa(-123));
-	printf("%s\n", ft_itoa(atoi(av[1])));
-}
-	*/
+//int	main()
+//{
+//	printf("%s\n", ft_itoa(0));
+//	//printf("%s\n", ft_itoa(atoi(av[1])));
+//}
