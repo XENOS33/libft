@@ -6,7 +6,7 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/23 13:11:57 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/23 17:36:37 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/24 00:54:21 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,7 +39,7 @@ char	*ft_itoa(int n)
 
 	nb = n;
 	len = ft_nbrlen(nb);
-	res = malloc(sizeof(char) * (len + 1));
+	res = ft_calloc(sizeof(char), (len + 1));
 	if (!res)
 		return (NULL);
 	res[len] = '\0';
