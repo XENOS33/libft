@@ -6,48 +6,53 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/23 13:11:57 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/23 15:13:11 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/23 17:13:40 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char *ft_itoa(int n)
+static int	ft_nbrlen(long nb)
 {
-	int        size;
-    int        sign;
-    long        tmp;
-    long        i;
-	long		nb;
-    char    *res;
+	int	len;
 
-	nb = n;
-	size = 1;
-	sign = 0;
+	len = 1;
 	if (nb < 0)
 	{
-		sign = 1;
-		nb *= -1;
+		len++;
+		nb = -nb;
 	}
-	tmp = nb;
-	while (tmp > 9)
+	while (nb > 9)
 	{
-		tmp = tmp / 10;
-		size ++;
+		nb /= 10;
+		len++;
 	}
-	res = malloc (sizeof (char) * (size + sign + 1));
+	return (len);
+}
+
+char	*ft_itoa(int n)
+{
+	int		len;
+	int		i;
+	long	nb;
+	char	*res;
+
+	nb = n;
+	len = ft_nbrlen(nb);
+	res = malloc(sizeof(char) * (len + 1));
 	if (!res)
-		return (0);
-	res[size + sign] = '\0';
-    i = size + sign - 1;
-	while (size > 0)
+		return (NULL);
+	res[len] = '\0';
+	i = len - 1;
+	if (nb < 0)
+		nb = -nb;
+	while (i >= 0 && (i > 0 || n >= 0))
 	{
-		res[i] = (nb % 10) + '0';
-        nb /= 10;
-        i--;
-        size--;
+		res[i] = nb % 10 + '0';
+		nb /= 10;
+		i--;
 	}
-	if (sign)
+	if (n < 0)
 		res[0] = '-';
 	return (res);
 }

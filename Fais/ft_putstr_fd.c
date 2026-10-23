@@ -6,13 +6,13 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/23 16:32:56 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/23 16:39:57 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/23 17:16:01 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void ft_putstr_fd(char *s, int fd)
+void	ft_putstr_fd(char *s, int fd)
 {
 	if (!s)
 		return ;

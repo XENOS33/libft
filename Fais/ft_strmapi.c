@@ -6,16 +6,16 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/23 15:37:00 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/23 15:41:40 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/23 17:14:47 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char *ft_strmapi(char const *s, char (*f)(unsigned int, char))
+char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 {
 	char	*res;
-	int	i;
+	int		i;
 
 	if (!s || !f)
 		return (NULL);

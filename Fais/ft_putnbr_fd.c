@@ -6,13 +6,13 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/23 16:48:01 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/23 16:51:35 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/23 17:15:47 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void ft_putnbr_fd(int n, int fd)
+void	ft_putnbr_fd(int n, int fd)
 {
 	char	c;
 
