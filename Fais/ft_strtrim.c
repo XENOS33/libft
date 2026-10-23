@@ -6,7 +6,7 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/23 00:33:06 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/23 01:54:04 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/23 02:33:54 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,7 +28,7 @@ char	*ft_strtrim(char const *s1, char const *set)
 	j = ft_strlen(s1);
 	while (j > i && ft_strrchr(set, s1[j - 1]))
 		j--;
-	result = malloc((i - j) + 1);
+	result = malloc((j - i) + 1);
 	if (!result)
 		return (NULL);
 	while (i < j)
@@ -40,3 +40,4 @@ char	*ft_strtrim(char const *s1, char const *set)
 	result[k] = '\0';
 	return (result);
 }
+
