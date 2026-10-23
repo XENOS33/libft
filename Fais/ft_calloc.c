@@ -6,22 +6,22 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/22 20:39:54 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/22 20:58:40 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/23 03:30:26 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void *ft_calloc(size_t n, size_t size)
+void	*ft_calloc(size_t n, size_t size)
 {
 	void	*s;
+
 	s = malloc(n * size);
 	if (!s)
 		return (NULL);
 	ft_bzero(s, n * size);
 	return (s);
 }
-
 
 /*
 int main(void)

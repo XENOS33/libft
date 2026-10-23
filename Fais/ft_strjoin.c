@@ -6,16 +6,16 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/22 23:57:10 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/23 00:27:46 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/23 03:33:21 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char *ft_strjoin(char const *s1, char const *s2)
+char	*ft_strjoin(char const *s1, char const *s2)
 {
-	int i;
-	int j;
+	int		i;
+	int		j;
 	size_t	len;
 	char	*s3;
 

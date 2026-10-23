@@ -6,7 +6,7 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/23 00:33:06 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/23 02:33:54 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/23 03:33:33 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,4 +40,3 @@ char	*ft_strtrim(char const *s1, char const *set)
 	result[k] = '\0';
 	return (result);
 }
-

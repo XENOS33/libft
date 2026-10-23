@@ -6,18 +6,18 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/22 22:56:35 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/23 00:10:05 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/23 03:32:46 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char *ft_substr(char const *s, unsigned int start, size_t len)
+char	*ft_substr(char const *s, unsigned int start, size_t len)
 {
-	size_t i;
+	size_t	i;
 	size_t	s_len;
 	size_t	sub_len;
-	char *s2;
+	char	*s2;
 
 	if (!s)
 		return (NULL);

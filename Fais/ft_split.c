@@ -6,16 +6,16 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/23 01:55:41 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/23 02:40:02 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/23 03:34:35 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-static size_t count_words(char const *s, char c)
+static	size_t	count_words(char const *s, char c)
 {
-	size_t i;
-	size_t count;
+	size_t	i;
+	size_t	count;
 
 	i = 0;
 	count = 0;
@@ -26,7 +26,7 @@ static size_t count_words(char const *s, char c)
 		if (s[i])
 			count++;
 		while (s[i] && s[i] != c)
-    		i++;
+			i++;
 	}
 	return (count);
 }
