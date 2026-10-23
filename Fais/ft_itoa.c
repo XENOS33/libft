@@ -1,0 +1,61 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_itoa.c                                          :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/10/23 13:11:57 by clbranas          #+#    #+#             */
+/*   Updated: 2026/10/23 14:41:22 by clbranas         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "libft.h"
+
+char *ft_itoa(int n)
+{
+	int        size;
+    int        sign;
+    int        tmp;
+    int        i;
+    char    *res;
+
+	size = 1;
+	sign = 0;
+	if (!n)
+		return (0);
+	if (n < 0)
+	{
+		sign = 1;
+		n *= -1;
+	}
+	tmp = n;
+	while (tmp > 9)
+	{
+		tmp = tmp / 10;
+		size ++;
+	}
+	res = malloc (sizeof (char) * (size + sign + 1));
+	if (!res)
+		return (0);
+	res[size + sign] = '\0';
+    i = size + sign - 1;
+	while (size > 0)
+	{
+		res[i] = (n % 10) + '0';
+        n /= 10;
+        i--;
+        size--;
+	}
+	if (sign)
+		res[0] = '-';
+	return (res);
+}
+
+/*
+int	main(int ac, char **av)
+{
+	//printf("%s\n", ft_itoa(-123));
+	printf("%s\n", ft_itoa(atoi(av[1])));
+}
+	*/
