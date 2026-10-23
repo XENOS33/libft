@@ -6,7 +6,7 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/23 13:11:57 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/23 14:41:22 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/23 15:13:11 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,20 +16,20 @@ char *ft_itoa(int n)
 {
 	int        size;
     int        sign;
-    int        tmp;
-    int        i;
+    long        tmp;
+    long        i;
+	long		nb;
     char    *res;
 
+	nb = n;
 	size = 1;
 	sign = 0;
-	if (!n)
-		return (0);
-	if (n < 0)
+	if (nb < 0)
 	{
 		sign = 1;
-		n *= -1;
+		nb *= -1;
 	}
-	tmp = n;
+	tmp = nb;
 	while (tmp > 9)
 	{
 		tmp = tmp / 10;
@@ -42,8 +42,8 @@ char *ft_itoa(int n)
     i = size + sign - 1;
 	while (size > 0)
 	{
-		res[i] = (n % 10) + '0';
-        n /= 10;
+		res[i] = (nb % 10) + '0';
+        nb /= 10;
         i--;
         size--;
 	}
