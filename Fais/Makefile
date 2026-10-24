@@ -23,6 +23,7 @@ SOURCES = \
 	ft_tolower.c \
 	ft_strchr.c \
 	ft_strrchr.c \
+	ft_strchr.c \
 	ft_memchr.c \
 	ft_memcmp.c \
 	ft_strnstr.c \
