@@ -6,13 +6,13 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/23 20:02:06 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/23 22:33:10 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/24 03:05:39 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-t_list *ft_lstnew(void *content)
+t_list	*ft_lstnew(void *content)
 {
 	t_list	*new_node;
 
