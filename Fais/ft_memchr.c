@@ -6,7 +6,7 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/22 17:35:04 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/24 01:40:08 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/24 03:43:49 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,7 @@ void	*ft_memchr(const void *s, int c, size_t n)
 	while (i < n)
 	{
 		if (s1[i] == (unsigned char)c)
-			return ((void *)&s1[i]);
+			return ((void *)s1 + i);
 		i++;
 	}
 	return (NULL);
