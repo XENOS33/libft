@@ -6,7 +6,7 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/24 01:59:58 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/24 03:07:06 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/24 20:16:33 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,29 +27,29 @@ void	ft_lstclear(t_list **lst, void (*del)(void*))
 }
 
 /*
-int	main()
+int main()
 {
-	t_list	*lst;
+	t_list *tab;
 
-	lst = ft_lstnew(malloc(10));
-	if (!lst)
+	int index;
+	int c;
+	int n;
+
+	n = 42;
+	c = 42;
+	index = 0;
+	tab = malloc(sizeof (t_list) * n);
+	if (!tab)
 		return (0);
-	lst->next = ft_lstnew(malloc(10));
-	if (!lst->next)
+	while(index != n)
 	{
-		ft_lstclear(&lst, free);
-		return (0);
+		tab[index].content = &c;
+		tab[index].next = &tab[index + 1];
+		index++;
 	}
-	lst->next->next = ft_lstnew(malloc(10));
-	if (!lst->next->next)
-	{
-		ft_lstclear(&lst, free);
-		return (0);
-	}
-	printf("Avant \n%d", ft_lstsize(lst));
-	printf("\n");
-	ft_lstclear(&lst, free);
-	printf("Apres\n%d", ft_lstsize(lst));
-	return (0);
+	tab[index - 1].next = NULL;
+	printf("%d\n", ft_lstsize(tab));
+	ft_lstclear(&tab, NULL);
+	printf("%d\n", ft_lstsize(tab));
 }
 */

@@ -6,47 +6,47 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/23 13:11:57 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/24 00:54:21 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/24 17:36:45 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-static int	ft_nbrlen(long nb)
+static int	ft_divcount(long nb)
 {
-	int	len;
+	int	count;
 
-	len = 1;
+	count = 1;
 	if (nb < 0)
 	{
-		len++;
+		count++;
 		nb *= -1;
 	}
 	while (nb > 9)
 	{
 		nb /= 10;
-		len++;
+		count++;
 	}
-	return (len);
+	return (count);
 }
 
 char	*ft_itoa(int n)
 {
-	int		len;
+	int		count;
 	int		i;
 	long	nb;
 	char	*res;
 
 	nb = n;
-	len = ft_nbrlen(nb);
-	res = ft_calloc(sizeof(char), (len + 1));
+	count = ft_divcount(nb);
+	res = ft_calloc(sizeof(char), (count + 1));
 	if (!res)
 		return (NULL);
-	res[len] = '\0';
-	i = len - 1;
+	res[count] = '\0';
+	i = count - 1;
 	if (nb < 0)
 		nb = -nb;
-	while (i >= 0 && (i > 0 || n >= 0))
+	while (i >= 0 && (i >= 0 || n >= 0))
 	{
 		res[i] = nb % 10 + '0';
 		nb /= 10;

@@ -2,7 +2,6 @@
 CC = cc
 CFLAGS = -Wall -Wextra -Werror
 NAME = libft.a
-HEADER = libft.h
 
 SOURCES = \
 	ft_atoi.c \
@@ -55,9 +54,11 @@ OBJECTS = $(SOURCES:.c=.o)
 all: $(NAME)
 
 $(NAME): $(OBJECTS)
-	ar rcs $@ $^
+	ar r $@ $?
 
-%.o: %.c $(HEADER)
+bonus: all
+
+%.o: %.c
 	$(CC) $(CFLAGS) -c $< -o $@
 
 clean:

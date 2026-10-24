@@ -6,7 +6,7 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/23 20:02:06 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/24 03:05:39 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/24 20:16:16 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,13 +25,16 @@ t_list	*ft_lstnew(void *content)
 }
 
 /*
-int main()
+int    main(void)
 {
-	t_list	*new;
+    t_list    *node;
 
-	new = ft_lstnew(NULL);
-	printf("%s\n", (char *)new->content);
-	free(new);
-	return (0);
+    node = ft_lstnew("Bonjour 42");
+    if (!node)
+        return (1);
+    printf("Content : %s\n", (char *)node->content);
+    printf("Next : %p\n", (void *)node->next);
+    free(node);
+    return (0);
 }
 */
