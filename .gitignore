@@ -1,2 +1,5 @@
+.gitignore
+*.o
+libft.a
 libft_tester
-compile_commands.json
+libftTester/
