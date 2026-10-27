@@ -1,42 +1,45 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_strtrim.c                                       :+:      :+:    :+:   */
+/*   ft_atoi.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/23 00:33:06 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/26 15:27:29 by clbranas         ###   ########.fr       */
+/*   Created: 2026/07/11 23:53:29 by clbranas          #+#    #+#             */
+/*   Updated: 2026/10/27 12:57:25 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char	*ft_strtrim(char const *s1, char const *set)
+int	ft_atoi(const char *nptr)
 {
-	char	*result;
-	int		i;
-	int		j;
-	int		k;
+	int	i;
+	int	nb;
+	int	res;
 
+	res = 0;
+	nb = 1;
 	i = 0;
-	k = 0;
-	if (!s1 || !set)
-		return (NULL);
-	while (s1[i] && ft_strrchr(set, s1[i]))
+	while ((nptr[i] >= '\t' && nptr[i] <= '\r') || nptr[i] == ' ')
 		i++;
-	j = ft_strlen(s1);
-	while (j > i && ft_strrchr(set, s1[j - 1]))
-		j--;
-	result = ft_malloc((j - i) + 1);
-	if (!result)
-		return (NULL);
-	while (i < j)
+	if (nptr[i] == '-' || nptr[i] == '+')
 	{
-		result[k] = s1[i];
+		if (nptr[i] == '-')
+			nb *= -1;
 		i++;
-		k++;
 	}
-	result[k] = '\0';
-	return (result);
+	while (nptr[i] >= '0' && nptr[i] <= '9')
+	{
+		res = res * 10 + (nptr[i] - '0');
+		i++;
+	}
+	return (res * nb);
 }
+
+/*
+int main()
+{
+	printf("%d\n", ft_atoi("+0123456789"));
+}
+*/

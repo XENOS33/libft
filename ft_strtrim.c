@@ -1,45 +1,42 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_atoi.c                                          :+:      :+:    :+:   */
+/*   ft_strtrim.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/07/11 23:53:29 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/21 21:51:42 by clbranas         ###   ########.fr       */
+/*   Created: 2026/10/23 00:33:06 by clbranas          #+#    #+#             */
+/*   Updated: 2026/10/27 12:59:38 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	ft_atoi(const char *nptr)
+char	*ft_strtrim(char const *s1, char const *set)
 {
-	int	i;
-	int	nb;
-	int	res;
+	char	*result;
+	int		i;
+	int		j;
+	int		k;
 
-	res = 0;
-	nb = 1;
 	i = 0;
-	while ((nptr[i] >= '\t' && nptr[i] <= '\r') || nptr[i] == ' ')
+	k = 0;
+	if (!s1 || !set)
+		return (NULL);
+	while (s1[i] && ft_strrchr(set, s1[i]))
 		i++;
-	if (nptr[i] == '-' || nptr[i] == '+')
+	j = ft_strlen(s1);
+	while (j > i && ft_strrchr(set, s1[j - 1]))
+		j--;
+	result = malloc((j - i) + 1);
+	if (!result)
+		return (NULL);
+	while (i < j)
 	{
-		if (nptr[i] == '-')
-			nb *= -1;
+		result[k] = s1[i];
 		i++;
+		k++;
 	}
-	while (nptr[i] >= '0' && nptr[i] <= '9')
-	{
-		res = res * 10 + (nptr[i] - '0');
-		i++;
-	}
-	return (res * nb);
+	result[k] = '\0';
+	return (result);
 }
-
-/*
-int main()
-{
-	printf("%d\n", ft_atoi("+0123456789"));
-}
-*/

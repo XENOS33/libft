@@ -108,7 +108,7 @@ and provide reusable utilities for string manipulation, conversion, and output.
 ## Part 3 - Lincked Lists
 > This part introduces singly linked lists and dynamic data structures.
 The functions operate on the t_list structure defined in libft.h
-```
+```c
 typedef struct s_list
 {
 	void			*content;

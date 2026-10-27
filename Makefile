@@ -22,7 +22,6 @@ SOURCES = \
 	ft_tolower.c \
 	ft_strchr.c \
 	ft_strrchr.c \
-	ft_strchr.c \
 	ft_memchr.c \
 	ft_memcmp.c \
 	ft_strnstr.c \
@@ -54,9 +53,7 @@ OBJECTS = $(SOURCES:.c=.o)
 all: $(NAME)
 
 $(NAME): $(OBJECTS)
-	ar r $@ $?
-
-bonus: all
+	ar rcs $(NAME) $(OBJECTS)
 
 %.o: %.c
 	$(CC) $(CFLAGS) -c $< -o $@
