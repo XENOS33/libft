@@ -12,13 +12,9 @@
 
 #ifndef LIBFT_H
 # define LIBFT_H
-# include <string.h>
-# include <stdio.h>
+
 # include <unistd.h>
-# include <ctype.h>
 # include <stdlib.h>
-# include <ctype.h>
-# include <stdint.h>
 
 typedef struct s_list
 {
