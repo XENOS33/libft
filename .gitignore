@@ -1,5 +1,0 @@
-.gitignore
-*.o
-libft.a
-libft_tester
-libftTester/
