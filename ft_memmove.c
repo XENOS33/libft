@@ -6,44 +6,36 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/21 15:47:17 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/28 12:37:22 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/28 23:02:18 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-static void	*lr_mv(unsigned char *tmp_dest, unsigned char *tmp_src,
-		size_t i, size_t n)
-{
-	while (i < n)
-	{
-		tmp_dest[i] = tmp_src[i];
-		i++;
-	}
-	return (tmp_dest);
-}
-
 void	*ft_memmove(void *dest, const void *src, size_t n)
 {
 	size_t			i;
-	unsigned char	*tmp_dest;
-	unsigned char	*tmp_src;
+	unsigned char	*d;
+	unsigned char	*s;
 
-	i = 0;
-	tmp_dest = ((unsigned char *) dest);
-	tmp_src = ((unsigned char *) src);
 	if (!dest && !src)
 		return (NULL);
-	if (tmp_dest > tmp_src && tmp_dest < tmp_src + n)
+	d = (unsigned char *)dest;
+	s = (unsigned char *)src;
+	if (d > s && d < s + n)
 	{
-		i = n ;
-		while (i != 0)
-		{
-			i--;
-			tmp_dest[i] = tmp_src[i];
-		}
+		i = n;
+		while (i--)
+			d[i] = s[i];
 	}
 	else
-		lr_mv(tmp_dest, tmp_src, i, n);
-	return (tmp_dest);
+	{
+		i = 0;
+		while (i < n)
+		{
+			d[i] = s[i];
+			i++;
+		}
+	}
+	return (dest);
 }
