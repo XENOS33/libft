@@ -6,7 +6,7 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/21 09:58:57 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/21 21:53:34 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/28 11:03:06 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,37 +14,7 @@
 
 void	*ft_memset(void *s, int c, size_t n)
 {
-	size_t	i;
-
-	i = 0;
-	while (i < n)
-	{
-		((unsigned char *) s)[i] = c;
-		i ++;
-	}
+	while (n--)
+		((unsigned char *) s)[n] = c;
 	return (s);
 }
-
-/*
-
-int main() 
-{
-    int array [] = { 54, 85, 20, 63, 21 };
-    size_t size = sizeof( int ) * 5;
-    int length;
-
-    for( length=0; length<5; length++) {
-        printf( "%d ", array[ length ] );
-    }
-    printf( "\n" );
-
-    ft_memset( array, 0, size );
-
-    for( length=0; length<5; length++) {
-        printf( "%d ", array[ length ] );
-    }
-    printf( "\n" );
-    
-    return 0;
-}
-*/

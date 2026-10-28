@@ -6,7 +6,7 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 11:54:48 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/21 21:52:29 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/28 12:36:35 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,12 +18,3 @@ int	ft_isdigit(int c)
 		return (0);
 	return (1);
 }
-
-/*
-
-int main()
-{
-    int c = 5;
-    printf("%d\n", ft_isdigit(c));
-}
-*/

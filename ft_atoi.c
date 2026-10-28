@@ -6,7 +6,7 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/11 23:53:29 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/27 12:57:25 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/28 12:36:07 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,10 +36,3 @@ int	ft_atoi(const char *nptr)
 	}
 	return (res * nb);
 }
-
-/*
-int main()
-{
-	printf("%d\n", ft_atoi("+0123456789"));
-}
-*/

@@ -6,7 +6,7 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 11:55:52 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/22 11:07:41 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/28 12:38:06 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,18 +18,3 @@ int	ft_toupper(int c)
 		c -= 32;
 	return (c);
 }
-
-/*
-int main()
-{
-	int i;
-
-	i = 97;
-	while (i <= 122)
-	{
-		int c = i;
-		printf("%d\n", ft_toupper (c));
-		i++;
-	}
-}
-*/

@@ -6,7 +6,7 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 11:55:23 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/22 20:23:18 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/28 12:37:50 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,13 +31,3 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 	}
 	return (NULL);
 }
-
-/*
-int main()
-{
-	char *str = "Bonjour le monde";
-
-	printf("%s\n", ft_strnstr(str, "monde", 16));
-	printf("%s\n", ft_strnstr(str, "monde", 10));
-}
-*/

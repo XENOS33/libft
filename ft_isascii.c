@@ -6,7 +6,7 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 11:54:41 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/21 22:05:55 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/28 12:36:30 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,14 +19,3 @@ int	ft_isascii(int c)
 	else
 		return (1);
 }
-
-/*
-
-int main()
-{
-    int c;
-
-    c = 127;
-    printf("%d\n", ft_isascii(c));
-}
-*/

@@ -6,7 +6,7 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/22 17:35:04 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/24 03:43:49 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/28 12:37:13 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,22 +27,3 @@ void	*ft_memchr(const void *s, int c, size_t n)
 	}
 	return (NULL);
 }
-
-/*
-int main() {
-
-    char tab[] = { 10, 20, 30, 40, 50, 60, 70, 80, 90, 100 };
-    const unsigned int size = 10;
-
-    void * found = ft_memchr( tab, 57, size );
-    printf( "57 is %s\n", ( found != NULL ? "found" : "not found" ) );
-
-    found = ft_memchr( tab, 50, size );
-    printf( "50 is %s\n", ( found != NULL ? "found" : "not found" ) );
-    if ( found != NULL ) {
-        printf( "La valeur à la position calculer est %d\n", *((char *) found) );
-    }
-
-    return EXIT_SUCCESS;
-}
-*/

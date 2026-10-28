@@ -6,7 +6,7 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 11:55:30 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/22 20:13:17 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/28 12:37:46 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,13 +27,3 @@ int	ft_strncmp(const char *s1, const char *s2, size_t n)
 	}
 	return (0);
 }
-
-/*
-int main(void)
-{
-    const char s1[] = "tAst";
-    const char s2[] = "tast";
-    size_t n = 2;
-    printf("%d\n", ft_strncmp(s1, s2, n));
-}
-*/

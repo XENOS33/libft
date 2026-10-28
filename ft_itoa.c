@@ -6,7 +6,7 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/23 13:11:57 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/24 17:36:45 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/28 12:36:45 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -56,9 +56,3 @@ char	*ft_itoa(int n)
 		res[0] = '-';
 	return (res);
 }
-
-//int	main()
-//{
-//	printf("%s\n", ft_itoa(0));
-//	//printf("%s\n", ft_itoa(atoi(av[1])));
-//}

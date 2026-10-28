@@ -6,7 +6,7 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 11:17:43 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/21 21:52:09 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/28 12:36:27 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,12 +19,3 @@ int	ft_isalpha(int c)
 	else
 		return (1);
 }
-
-/*
-
-int main()
-{
-    int c = 5;
-    printf("%d\n", ft_isalpha(c));
-}
-*/

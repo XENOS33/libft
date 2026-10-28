@@ -6,7 +6,7 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/21 18:03:10 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/22 00:36:54 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/28 12:38:47 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,30 +30,7 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	if (len_dst == size)
 		return (size + len_src);
 	while (src[i] && i < size - len_dst - 1)
-	{
-		dst[j] = src[i];
-		i++;
-		j++;
-	}
+		dst[j++] = src[i++];
 	dst[j] = '\0';
 	return (len_dst + len_src);
 }
-/*
-int main() {
-
-    char buffer2[10] = "test";
-    size_t needed2 = strlcat( buffer2, "Ouiiiiii", 8 );
-    printf( "%s\n", buffer2 );
-    printf( "taille necessaire : %zu\n", needed2 );
-
-    printf("\n");
-    
-    char buffer[10] = "test";
-    size_t needed = ft_strlcat( buffer, "Ouiiiiii", 8 );
-
-    printf( "%s\n", buffer );
-    printf( "taille necessaire : %zu\n", needed );
-
-    return 0;
-}
-*/

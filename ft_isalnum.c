@@ -6,7 +6,7 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 11:54:31 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/21 22:04:49 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/28 12:36:22 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,11 +20,3 @@ int	ft_isalnum(int c)
 	else
 		return (0);
 }
-
-/*
-int main()
-{
-    int c = 0;
-    printf("%d\n", ft_isalnum(c));
-}
-*/

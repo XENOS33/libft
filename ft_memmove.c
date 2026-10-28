@@ -6,7 +6,7 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/21 15:47:17 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/22 11:21:20 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/28 12:37:22 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -47,20 +47,3 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 		lr_mv(tmp_dest, tmp_src, i, n);
 	return (tmp_dest);
 }
-
-/*
-int main()
-{
-    //int n = 22;
-    char src[] = "lorem ipum dolor sit amet";
-	char src2[] = "lorem ipum dolor sit amet";
-	char *dest = src + 1;
-	char *dest2 = src2 + 1;
-    ft_memmove(dest, src, 8);
-    write(1, dest, 22);
-    printf("\n");
-    memmove(dest2, src2, 8);
-    write(1, dest2, 22);
-    printf("\n");
-}
-*/

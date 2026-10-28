@@ -6,7 +6,7 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 11:55:03 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/21 21:42:01 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/28 11:04:10 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,12 +27,3 @@ char	*ft_strchr(const char *s, int c)
 		return ((char *)&s[i]);
 	return (NULL);
 }
-
-/*
-int main()
-{
-	const char *s = "ceci est un test";
-	int c = 's';
-	printf("%s\n", ft_strchr(s, c));
-}
-*/

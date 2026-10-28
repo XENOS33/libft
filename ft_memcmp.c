@@ -6,7 +6,7 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/22 19:16:09 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/22 20:21:43 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/28 12:37:17 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,16 +29,3 @@ int	ft_memcmp(const void *s1, const void *s2, size_t n)
 	}
 	return (0);
 }
-
-/*
-int main(void)
-{
-    char s1[] = "abc";
-    char s2[] = "abd";
-
-    printf("%d\n", memcmp(s1, s2, 2));
-    printf("%d\n", memcmp(s1, s2, 3));
-
-    return (0);
-}
-*/

@@ -6,7 +6,7 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 11:55:09 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/23 22:40:24 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/28 12:37:37 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,22 +31,3 @@ size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 		i++;
 	return (i);
 }
-
-/*
-int main()
-{
-
-    char dst[] = "";
-    char src[] = "";
-    size_t needed = ft_strlcpy( dst, src, sizeof dst );
-
-    printf( "%s\n", dst );
-    printf( "taille source : %zu\n", needed );
-    printf("\n");
-    size_t needed2 = strlcpy( dst, src, sizeof dst );
-    printf( "%s\n", dst );
-    printf( "taille source : %zu\n", needed2 );
-    
-    return 0;
-}
-*/

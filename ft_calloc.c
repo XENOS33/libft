@@ -6,7 +6,7 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/22 20:39:54 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/23 16:04:38 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/28 12:36:18 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,23 +24,3 @@ void	*ft_calloc(size_t n, size_t size)
 	ft_bzero(s, n * size);
 	return (s);
 }
-
-/*
-int main(void)
-{
-    int     *tab;
-    size_t  i;
-
-    tab = ft_calloc(5, sizeof(int));
-    if (tab == NULL)
-        return (1);
-    i = 0;
-    while (i < 5)
-    {
-        printf("%d\n", tab[i]);
-        i++;
-    }
-    free(tab);
-    return (0);
-}
-*/

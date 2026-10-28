@@ -6,7 +6,7 @@
 /*   By: clbranas <clbranas@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 11:55:47 by clbranas          #+#    #+#             */
-/*   Updated: 2026/10/27 12:55:33 by clbranas         ###   ########.fr       */
+/*   Updated: 2026/10/28 12:38:02 by clbranas         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,12 +18,3 @@ int	ft_tolower(int c)
 		c += 32;
 	return (c);
 }
-
-/*
-
-int main()
-{
-	int c = 65;
-	printf("%d\n", ft_tolower (c));
-}
-*/
